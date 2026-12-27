@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLIENT &times; YOUR STUDIO &middot; Proposal</title>
+<style>
+  :root{
+    --cream:#f6f2ea;
+    --paper:#fffdf8;
+    --ink:#26312e;
+    --green:#1f3a33;
+    --green-2:#2f5148;
+    --muted:#6f776f;
+    --line:#ddd6c7;
+    --gold:#a9843f;
+    --soft:#efe9dc;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:#e7e2d6;color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    font-size:13px;line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .serif{font-family:Georgia,"Times New Roman",serif;}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--green);font-weight:600;margin:0;}
+  a{color:var(--green-2);}
+  .page{
+    width:8.5in;min-height:11in;background:var(--cream);margin:16px auto;
+    padding:0.85in 0.9in 0.7in;position:relative;box-shadow:0 2px 14px rgba(0,0,0,.12);
+    display:flex;flex-direction:column;
+  }
+  .bar{background:var(--green);color:#f4efe4;font-size:11px;letter-spacing:.14em;
+    font-weight:600;padding:7px 14px;border-radius:3px;text-transform:uppercase;}
+  .sec-title{font-size:24px;margin:18px 0 6px;}
+  .lead{color:#3a4440;font-size:13px;margin:0 0 12px;}
+  .eyebrow{font-size:11px;letter-spacing:.22em;color:var(--gold);font-weight:700;text-transform:uppercase;}
+  .grp{margin:14px 0 0;}
+  .grp h3{font-size:14.5px;margin-bottom:3px;}
+  .grp ul{margin:2px 0 0;padding-left:0;list-style:none;}
+  .grp li{position:relative;padding-left:16px;margin:2px 0;color:#333c39;}
+  .grp li::before{content:"·";position:absolute;left:4px;color:var(--gold);font-weight:700;}
+  .grp li b{color:var(--green-2);}
+  table{width:100%;border-collapse:collapse;margin:10px 0 0;font-size:12px;}
+  th{background:var(--green);color:#f4efe4;text-align:left;padding:8px 10px;font-weight:600;font-size:11px;letter-spacing:.03em;}
+  td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top;background:var(--paper);}
+  tr:nth-child(even) td{background:#faf7f0;}
+  tr.tot td{background:#e8eee9;font-weight:700;color:var(--green);border-bottom:1px solid #cbd6ce;}
+  tr.sub td{background:#f1ece0;font-weight:600;color:var(--green-2);}
+  .role{white-space:nowrap;font-weight:600;color:var(--green-2);}
+  .num{white-space:nowrap;font-weight:700;color:var(--green-2);}
+  .flow{display:flex;gap:8px;margin:8px 0 4px;}
+  .step{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:9px 10px;position:relative;font-size:11px;color:#39433f;}
+  .step .n{width:19px;height:19px;border-radius:50%;background:var(--green);color:#f4efe4;
+    display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;margin-bottom:6px;}
+  .step b{color:var(--green-2);display:block;margin-bottom:2px;font-size:11.5px;}
+  .arrow{align-self:center;color:var(--gold);font-weight:700;}
+  .flow-h{font-size:15px;margin:16px 0 2px;}
+  .flow-p{color:var(--muted);font-size:11.5px;margin:0 0 2px;}
+  .foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:10.5px;display:flex;justify-content:space-between;}
+  .two{display:flex;gap:18px;}
+  .two > div{flex:1;}
+  .three{display:flex;gap:12px;}
+  .three > div{flex:1;}
+  .card{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:5px;padding:11px 13px;margin-top:8px;}
+  .card h3{font-size:14px;margin-bottom:3px;}
+  .card p{margin:0;color:#3a4440;font-size:12px;}
+  .card .tag{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:4px;}
+  .kv{margin:0;color:#3a4440;font-size:12px;}
+  .kv b{color:var(--green-2);}
+  .note{background:#eef1ea;border:1px solid #d7ddce;border-radius:6px;padding:10px 13px;font-size:12px;color:#33413b;margin-top:12px;}
+  .cover{justify-content:center;}
+  .cover .rule{width:54px;height:3px;background:var(--gold);margin:18px 0 20px;}
+  .cover h1{font-size:42px;line-height:1.08;}
+  .cover .sub{font-size:15px;color:#3a4440;margin-top:14px;max-width:78%;}
+  .cover .meta{font-size:12px;color:var(--muted);margin-top:10px;letter-spacing:.02em;}
+  .cover .tags{margin-top:120px;color:var(--green-2);font-size:12px;letter-spacing:.04em;}
+  .gantt{margin:12px 0 0;font-size:11px;}
+  .gantt .row{display:flex;align-items:center;margin:5px 0;}
+  .gantt .lbl{width:180px;color:var(--green-2);font-weight:600;font-size:11.5px;}
+  .gantt .track{flex:1;height:16px;background:var(--paper);border:1px solid var(--line);border-radius:3px;position:relative;}
+  .gantt .fill{position:absolute;top:0;bottom:0;background:var(--green);border-radius:2px;}
+  .gantt .fill.g2{background:var(--green-2);}
+  .gantt .fill.g3{background:var(--gold);}
+  .gantt .scale{display:flex;margin-left:180px;color:var(--muted);font-size:10px;margin-top:4px;}
+  .gantt .scale span{flex:1;text-align:left;}
+  @media print{
+    html,body{background:#fff;}
+    .page{margin:0;box-shadow:none;width:auto;min-height:auto;height:100vh;page-break-after:always;}
+    .page:last-child{page-break-after:auto;}
+  }
+  @page{size:letter;margin:0;}
+</style>
+</head>
+
+<body>
+
+<!-- ============================================================
+     SKELETON. The studio name below is filled in by scripts/configure
+     during setup. Copy this file, replace the title above, then build
+     pages from the patterns here. Every .page is 8.5in x 11in and is
+     HARD CLIPPED at 1056px in print. Probe before exporting.
+     ============================================================ -->
+
+<!-- ============ COVER ============ -->
+<section class="page cover">
+  <div class="eyebrow">CLIENT &times; YOUR STUDIO</div>
+  <div class="rule"></div>
+  <h1>Headline Over<br/>Two or Three Lines</h1>
+  <div class="sub serif">One or two sentences naming what the client gets, in their own terms.</div>
+  <div class="meta">Proposal for discussion &nbsp;&middot;&nbsp; Prepared by YOUR STUDIO, MONTH YEAR</div>
+  <div class="tags">01 &middot; Section &nbsp;|&nbsp; 02 &middot; Section &nbsp;|&nbsp; 03 &middot; Section</div>
+  <div class="foot"><span>CLIENT &times; YOUR STUDIO &nbsp;|&nbsp; DOC TITLE</span><span>Cover</span></div>
+</section>
+
+<!-- ============ NUMBERED SECTION ============ -->
+<section class="page">
+  <div class="bar">01 &middot; Section Name</div>
+  <h2 class="sec-title serif">The sentence a reader remembers</h2>
+  <p class="lead">Framing paragraph.</p>
+
+  <!-- two-column split -->
+  <div class="two">
+    <div class="grp">
+      <h3 class="serif">Left heading</h3>
+      <ul><li>Point with <b>the load-bearing phrase bolded</b>.</li></ul>
+    </div>
+    <div class="grp">
+      <h3 class="serif">Right heading</h3>
+      <ul><li>Point.</li></ul>
+    </div>
+  </div>
+
+  <!-- module / line-item table: green header, .sub group rows, .tot totals -->
+  <table>
+    <thead><tr><th style="width:26px;">#</th><th style="width:140px;">Module</th><th>How it primarily works</th></tr></thead>
+    <tbody>
+      <tr class="sub"><td colspan="3">Group label</td></tr>
+      <tr><td class="num">1</td><td class="role">Name</td><td>Mechanism, not promise.</td></tr>
+      <tr class="tot"><td colspan="2">Total</td><td class="num">000</td></tr>
+    </tbody>
+  </table>
+
+  <!-- five-step mechanism chain; final step takes the gold star -->
+  <div class="flow">
+    <div class="step"><div class="n">1</div><b>Stage</b>What happens here.</div>
+    <div class="arrow">&rsaquo;</div>
+    <div class="step"><div class="n">2</div><b>Stage</b>What happens here.</div>
+    <div class="arrow">&rsaquo;</div>
+    <div class="step"><div class="n" style="background:var(--gold);">&#9733;</div><b>Outcome</b>The payoff.</div>
+  </div>
+
+  <!-- card: one idea needing a paragraph -->
+  <div class="card">
+    <span class="tag">Optional eyebrow</span>
+    <h3 class="serif">Claim</h3>
+    <p>Explanation.</p>
+  </div>
+
+  <!-- note: caveats, limits, scope fences. Use for honesty blocks. -->
+  <div class="note">
+    <b>Lead-in.</b> The limit or exclusion, stated plainly.
+  </div>
+
+  <!-- gantt: relative bars only, no week numbers unless dates are agreed -->
+  <div class="gantt">
+    <div class="row"><div class="lbl">Workstream</div><div class="track"><div class="fill" style="left:0%;width:30%;"></div></div></div>
+    <div class="scale"><span>Start</span><span>Mid</span><span>End</span></div>
+  </div>
+
+  <div class="foot"><span>CLIENT &times; YOUR STUDIO &nbsp;|&nbsp; DOC TITLE</span><span>Page 1 of N</span></div>
+</section>
+
+</body>
+</html>
